@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../lab6APP/lab6APP.vcxproj" Id="41c7a86a-2273-40c3-84a9-132fa7975685" />
+  <Project Path="../lab6LIB/lab6LIB.vcxproj" Id="ede98989-8f9e-40ca-a4fb-7df80b71a18d" />
+  <Project Path="lab6.vcxproj" Id="e2548f11-d5b5-4cf5-9484-6ca6c6ef8344" />
+</Solution>
