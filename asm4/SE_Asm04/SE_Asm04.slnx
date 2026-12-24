@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SE_Asm04_Asm/SE_Asm04_Asm.vcxproj" Id="3a55db68-e45d-4fed-a0d9-e8aa9d43e00b" />
+  <Project Path="SE_Asm04_Deserialize/SE_Asm04_Deserialize.vcxproj" Id="7320c23c-0e40-4af3-8926-751fe77f8e52" />
+  <Project Path="SE_Asm04_Serialize/SE_Asm04_Serialize.vcxproj" Id="c6ab34d9-99f7-4f55-82f3-087901742b20" />
+</Solution>

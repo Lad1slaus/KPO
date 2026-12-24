@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+  </Configurations>
+  <Folder Name="/Материалы/">
+    <File Path="README.md" />
+    <File Path="tests/control.lvd" />
+    <File Path="tests/cases.txt" />
+  </Folder>
+  <Project Path="SE_Lab21.vcxproj" Id="024730a3-d525-4998-b060-832a5f554a08" />
+</Solution>

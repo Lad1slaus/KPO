@@ -1,0 +1,5 @@
+main
+{
+declare integer x;
+x = 1 # 2;
+};

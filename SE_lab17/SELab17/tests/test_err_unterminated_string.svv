@@ -1,0 +1,5 @@
+main
+{
+declare string s;
+print 'незакрытая строка;
+};
